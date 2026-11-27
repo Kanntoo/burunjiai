@@ -1,0 +1,6 @@
+{
+  "name": "STATUS: PULSE",
+  "description": "AI social media & fame simulator — post statuses, customize characters, build relationships, and dominate trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
